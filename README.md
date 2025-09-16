@@ -40,3 +40,12 @@ Gracias a todos ustedes, este proyecto hoy es una realidad. 🚀
    git clone https://github.com/tuusuario/amigo-secreto.git
 2. Abre el archivo index.html en tu navegador.
 3. ¡Disfruta del sorteo 🎉!
+
+
+---
+## 📸Vista Previa
+<img width="1025" height="755" alt="image" src="https://github.com/user-attachments/assets/8a0096df-f4c2-4669-808d-3dbfb4322382" />
+<img width="1054" height="838" alt="image" src="https://github.com/user-attachments/assets/dbd2ce70-2b0f-4f0b-b978-2deba3191e97" />
+<img width="1483" height="882" alt="image" src="https://github.com/user-attachments/assets/4896e66f-cadb-4b3b-8779-144ddbe19405" />
+
+
